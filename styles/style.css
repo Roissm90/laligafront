@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .finished-before::before {
+    @apply absolute bottom-[16px] left-1/2 -translate-x-1/2 bg-black text-white text-[1rem] bg-[#FF4B44] text-white px-2 py-1;
+    content: "FIN";
+  }
+
+  .link-hover::after {
+    @apply absolute top-[85%] left-0 h-[2px] block bg-blue-800;
+    content: "";
+    width: 0;
+  }
+
+  .link-hover:hover {
+    @apply text-blue-800;
+  }
+
+  .link-hover:hover::after {
+    width: 100%;
+    transition: all ease 0.5s;
+  }
+
+  .link-hover:hover img {
+    @apply hidden;
+    transition: all ease 1s;
+  }
+
+  .anchor-list-item::after {
+    @apply absolute top-full left-0 h-[2px] block bg-white;
+    content: "";
+    width: 0;
+  }
+
+  .anchor-list-item:hover::after {
+    width: 100%;
+    transition: all ease 0.5s;
+  }
+
+  .text-red-custom {
+    color: #FF4B44;
+  }
+}

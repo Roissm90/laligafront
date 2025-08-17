@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Liga</title>
+    <link rel="stylesheet" href="./dist/styles.css" />
+  </head>
+  <body class="bg-black">
+    <header class="header-laliga py-4 bg-black fixed top-0 left-0 w-screen z-[1000]">
+      <div class="container mx-auto max-w-[1240px] px-4 flex flex-col justify-center items-center">
+        <div class="wrapper-logo aspect-square w-[60px] md:w-[120px] mb-8">
+          <img
+            src="./assets/laligalogo.png"
+            alt="la liga logo"
+            title="la liga logo"
+            class="object-cover object-center w-full max-w-full h-full max-h-full"
+          />
+        </div>
+        <ul class="anchor-list w-full list-anchor flex flex-nowrap justify-between md:justify-around items-center">
+            <li class="anchor-list-item w-fit relative" data-target="#sectionJornadas">
+                <a href="javascript:void(0)" class="text-white">Jornadas</a>
+            </li>
+            <li class="anchor-list-item w-fit relative" data-target="#sectionClasificacion">
+                <a href="javascript:void(0)" class="text-white">Clasificación</a>
+            </li>
+            <li class="anchor-list-item w-fit relative" data-target="#sectionEquipos">
+                <a href="javascript:void(0)" class="text-white">Equipos</a>
+            </li>
+        </ul>
+      </div>
+    </header>
+
+    <section class="section-jornada py-10 bg-white mt-[148px] md:mt-[208px]" id="sectionJornadas">
+      <div class="container mx-auto max-w-[1240px] px-4">
+        <ul
+          class="nav-laliga-list flex overflow-x-auto whitespace-nowrap space-x-4 mb-10 pb-4"
+        ></ul>
+        <div class="current-journey">
+          <h2 class="journey-title mb-8 text-center"></h2>
+          <div
+            class="table-journey flex flex-nowrap justify-between relative pb-16 px-4 relative mt-4 border-b-2 border-black"
+          >
+            <div class="home-team">
+              <h3 class="local"></h3>
+            </div>
+            <div
+              class="wrapper-result w-[60px] absolute top-[0] left-1/2 -translate-x-1/2"
+            >
+              <p class="result text-center text-[1rem]"></p>
+            </div>
+            <div class="away-team">
+              <h3 class="away"></h3>
+            </div>
+          </div>
+        </div>
+        <div class="target-journey">
+          <h2 class="journey-title mb-8 text-center"></h2>
+          <div
+            class="table-journey relative flex flex-nowrap justify-between relative pb-16 px-4 mt-4 border-b-2 border-black"
+          >
+            <div class="home-team">
+              <h3 class="local"></h3>
+            </div>
+            <div
+              class="wrapper-result w-[60px] absolute top-[0] left-1/2 -translate-x-1/2"
+            >
+              <p class="result text-center text-[1rem]"></p>
+            </div>
+            <div class="away-team">
+              <h3 class="away"></h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-clasificacion py-10 bg-white" id="sectionClasificacion">
+        <div class="container mx-auto max-w-[1240px] px-4">
+            <div class="table-clasification">
+                <div class="row flex flex-nowrap whitespace-nowrap space-x-4 px-4 py-4 bg-black">
+                    <p class="flex-1 text-end min-w-[100px] md:min-w-[280px] text-white"></p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">Ptos</p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">PG</p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">PE</p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">PP</p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">GF</p>
+                    <p class=" flex-1 text-end !ml-[2px] text-white">GC</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-equipos py-10 bg-white" id="sectionEquipos">
+        <div class="container mx-auto max-w-[1240px] px-4">
+            <ul class="anchor-list-teams w-full list-anchor flex flex-nowrap gap-4 justify-around items-center overflow-x-auto pb-4">
+
+            </ul>
+            <div class="wrapper-team w-full"></div>
+        </div>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="scripts/api.js"></script>
+    <script src="scripts/handlers.js"></script>
+  </body>
+</html>
